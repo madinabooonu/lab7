@@ -77,7 +77,7 @@ def get_survey_links_keyboard():
     ]
     return ReplyKeyboardMarkup(keyboard, resize_keyboard=True)
 
-
+#jami panelar shu yerda
 def get_admin_keyboard():
     """Admin panel klaviaturasi"""
     keyboard = [

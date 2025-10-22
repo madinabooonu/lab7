@@ -11,7 +11,7 @@ from export import export_to_excel
 
 logger = logging.getLogger(__name__)
 
-
+#shu yerda ogartirish kiritildai
 async def show_admin_panel(update: Update, context: ContextTypes.DEFAULT_TYPE):
     """Admin panelni ko'rsatish"""
     if not is_admin(update.effective_user.id):

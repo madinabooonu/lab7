@@ -137,5 +137,5 @@ async def show_dashboard(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"{get_direction_name(stats['top_direction'][0])} "
             f"({stats['top_direction'][1]} ta)\n"
         )
-
+#Bu hammasini motoring qiladigan joyi 
     await update.message.reply_text(dashboard_text)

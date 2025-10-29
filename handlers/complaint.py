@@ -45,7 +45,7 @@ async def handle_direction_choice(update: Update, context: ContextTypes.DEFAULT_
             f"✅ Yo'nalish: {direction_name}\n\n📚 Kursni tanlang:",
             reply_markup=get_courses_keyboard()
         )
-
+#yonalish tanlash joy 
 
 async def handle_course_choice(update: Update, context: ContextTypes.DEFAULT_TYPE):
     """Kurs tanlanganida"""
@@ -92,7 +92,7 @@ async def handle_subject_entry(update: Update, context: ContextTypes.DEFAULT_TYP
         f"📚 Fan: {subject_name}\n\n👨‍🏫 O'qituvchining ismini kiriting:",
         reply_markup=get_back_keyboard()
     )
-
+#
 
 async def handle_teacher_entry(update: Update, context: ContextTypes.DEFAULT_TYPE):
     """O'qituvchi ismi kiritilganida"""

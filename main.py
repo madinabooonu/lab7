@@ -69,7 +69,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         welcome_text,
         reply_markup=get_main_menu_keyboard()
     )
-
+# Salom hozir marge qilamiz
 
 async def handle_main_menu(update: Update, context: ContextTypes.DEFAULT_TYPE):
     """Asosiy menyu tugmalarini boshqarish"""

@@ -7,7 +7,7 @@ from config import DATABASE_NAME
 
 logger = logging.getLogger(__name__)
 
-
+#ozgar ey
 def init_database():
     """Ma'lumotlar bazasini yaratish"""
     conn = sqlite3.connect(DATABASE_NAME)

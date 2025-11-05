@@ -120,4 +120,4 @@ Muammolar yuzaga kelsa, bot loglarini tekshiring yoki botni qayta ishga tushirin
 
 ## 🔄 Yangilanishlar
 
-Bot doimiy ravishda yangilanadi. Eng so'nggi versiyani olish uchun repozitoriyani tekshiring.
+Bot doimiy ravishda yangilanadi. Eng so'nggi versiyani olish uchun repozitoriyani tekshiring.# lab7

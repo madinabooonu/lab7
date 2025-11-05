@@ -1,6 +1,6 @@
 # config.py
 # Bot sozlamalari va konstantalar
-
+#bu yerda ozgarish
 BOT_TOKEN = "8136137840:AAF7_Wf9KU2epPkGKdsijfdx6zIwNzPVfc8"
 ADMIN_IDS = [2015170305]
 

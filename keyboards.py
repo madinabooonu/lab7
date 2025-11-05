@@ -4,7 +4,7 @@
 from telegram import ReplyKeyboardMarkup, KeyboardButton
 from config import DIRECTIONS, COURSES, COMPLAINT_TYPES
 
-
+#Bu asosiy oyna
 def get_main_menu_keyboard():
     """Asosiy menyu klaviaturasi"""
     keyboard = [
@@ -89,7 +89,7 @@ def get_admin_keyboard():
     ]
     return ReplyKeyboardMarkup(keyboard, resize_keyboard=True)
 
-
+#orqa tugmasi uchn special code
 def get_back_keyboard():
     """Faqat orqaga tugmasi"""
     return ReplyKeyboardMarkup([[KeyboardButton("🔙 Orqaga")]], resize_keyboard=True)

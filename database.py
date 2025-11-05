@@ -6,8 +6,13 @@ import logging
 from config import DATABASE_NAME
 
 logger = logging.getLogger(__name__)
+<<<<<<< Updated upstream
 
 #ozgar ey
+=======
+# bazaga yozish
+
+>>>>>>> Stashed changes
 def init_database():
     """Ma'lumotlar bazasini yaratish"""
     conn = sqlite3.connect(DATABASE_NAME)
